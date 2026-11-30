@@ -19,6 +19,7 @@
   "vars": {
     "ADMIN_PASS": "admin",
     "DIARY_PASS": "1234",
-    "JWT_SECRET": "secret"
+    "JWT_SECRET": "secret",
+    "MODEL": "@cf/qwen/qwen3.8-27b"
   }
 }
