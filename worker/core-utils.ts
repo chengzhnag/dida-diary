@@ -7,6 +7,7 @@ export interface Env {
   ADMIN_PASS?: string;
   DIARY_PASS?: string;
   JWT_SECRET?: string;
+  MODEL?: string;
 }
 
 export const ok = <T>(c: Context, data: T) => c.json({ success: true, data } as ApiResponse<T>);
